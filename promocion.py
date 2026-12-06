@@ -74,4 +74,3 @@ if __name__ == "__main__":
     ]
 
     mostrar_reporte(menu_raw)
-
